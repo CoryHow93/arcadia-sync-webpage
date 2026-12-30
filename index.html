@@ -57,6 +57,23 @@
       box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
     }
 
+    .logo-wrap {
+      display: inline-block;
+      margin-bottom: 1.5rem;
+      padding: 0.5rem 0.75rem;
+      background-color: #ffffff;
+      border-radius: 16px;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.3);
+    }
+
+    .logo {
+      display: block;
+      width: 100%;
+      max-width: 240px;
+      height: auto;
+      margin: 0 auto;
+    }
+
     .badge {
       display: inline-flex;
       align-items: center;
@@ -92,7 +109,7 @@
     }
 
     h1 {
-      font-size: clamp(2.25rem, 6vw, 3.25rem);
+      font-size: clamp(2rem, 5.5vw, 2.75rem);
       font-weight: 700;
       letter-spacing: -0.03em;
       line-height: 1.1;
@@ -167,9 +184,14 @@
 </head>
 <body>
   <main>
-    <div class="badge">
-      <span class="dot" aria-hidden="true"></span>
-      Launching Soon
+    <div class="logo-wrap">
+      <img src="logo.png" alt="Arcadia Sync — AI Consulting & Automation" class="logo" />
+    </div>
+    <div>
+      <div class="badge">
+        <span class="dot" aria-hidden="true"></span>
+        Launching Soon
+      </div>
     </div>
     <h1>Arcadia Sync</h1>
     <p class="tagline">AI Consulting & Workflow Automation for Small Businesses</p>
